@@ -75,5 +75,60 @@
       "DEFAULT_PWM_SPINDLE_DISABLE_LASER_MODE": 1
     }
   },
-  "variants": []
+  "variants": [
+    {
+      "name": "WorkBee Z2+ 500x500",
+      "URL": "https://ooznest.co.uk/product/workbee-z2-plus/",
+      "setting_defaults": {
+        "DEFAULT_X_MAX_TRAVEL": 270,
+        "DEFAULT_Y_MAX_TRAVEL": 270,
+        "DEFAULT_Z_MAX_TRAVEL": 88
+      }
+    },
+    {
+      "name": "WorkBee Z2+ 750x750",
+      "URL": "https://ooznest.co.uk/product/workbee-z2-plus/",
+      "setting_defaults": {
+        "DEFAULT_X_MAX_TRAVEL": 520,
+        "DEFAULT_Y_MAX_TRAVEL": 520,
+        "DEFAULT_Z_MAX_TRAVEL": 88
+      }
+    },
+    {
+      "name": "WorkBee Z2+ 750x1000",
+      "URL": "https://ooznest.co.uk/product/workbee-z2-plus/",
+      "setting_defaults": {
+        "DEFAULT_X_MAX_TRAVEL": 520,
+        "DEFAULT_Y_MAX_TRAVEL": 770,
+        "DEFAULT_Z_MAX_TRAVEL": 88
+      }
+    },
+    {
+      "name": "WorkBee Z2+ 1000x1000",
+      "URL": "https://ooznest.co.uk/product/workbee-z2-plus/",
+      "setting_defaults": {
+        "DEFAULT_X_MAX_TRAVEL": 770,
+        "DEFAULT_Y_MAX_TRAVEL": 770,
+        "DEFAULT_Z_MAX_TRAVEL": 88
+      }
+    },
+    {
+      "name": "WorkBee Z2+ 1000x1500",
+      "URL": "https://ooznest.co.uk/product/workbee-z2-plus/",
+      "setting_defaults": {
+        "DEFAULT_X_MAX_TRAVEL": 770,
+        "DEFAULT_Y_MAX_TRAVEL": 1270,
+        "DEFAULT_Z_MAX_TRAVEL": 88
+      }
+    },
+    {
+      "name": "WorkBee Z2+ 1500x1500",
+      "URL": "https://ooznest.co.uk/product/workbee-z2-plus/",
+      "setting_defaults": {
+        "DEFAULT_X_MAX_TRAVEL": 1270,
+        "DEFAULT_Y_MAX_TRAVEL": 1270,
+        "DEFAULT_Z_MAX_TRAVEL": 88
+      }
+    }
+  ]
 }
