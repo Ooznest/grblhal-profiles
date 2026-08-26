@@ -6,6 +6,20 @@
       "URL": "https://ooznest.co.uk/",
       "type": "router",
       "description": "Ooznest WorkBee Z1+ CNC Machine"
+    },
+    {
+      "name": "Ooznest WorkBee Z2+",
+      "profileURL": "https://github.com/ooznest/grblhal-profiles/blob/main/profiles/workbeez2plus.json",
+      "URL": "https://ooznest.co.uk/",
+      "type": "router",
+      "description": "Ooznest WorkBee Z2+ CNC Machine"
+    },
+    {
+      "name": "Ooznest Linear Actuator",
+      "profileURL": "https://github.com/ooznest/grblhal-profiles/blob/main/profiles/actuator.json",
+      "URL": "https://ooznest.co.uk/",
+      "type": "router",
+      "description": "Ooznest Linear Actuator Controller"
     }
   ]
 }
