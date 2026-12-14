@@ -20,6 +20,13 @@
       "URL": "https://ooznest.co.uk/",
       "type": "router",
       "description": "Ooznest Linear Actuator Controller"
+    },
+    {
+      "name": "Ooznest Custom Rotary",
+      "profileURL": "https://github.com/ooznest/grblhal-profiles/blob/main/profiles/ooznest-custom-rotary.json",
+      "URL": "https://ooznest.co.uk/",
+      "type": "router",
+      "description": "Ooznest Motion Control Core with an independent rotary A axis"
     }
   ]
 }
