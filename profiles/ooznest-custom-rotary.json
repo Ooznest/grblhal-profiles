@@ -75,7 +75,7 @@
   },
   "variants": [
     {
-      "name": "DEFAULT",
+      "name": "3 axes with rotary",
       "setting_defaults": {}
     }
   ]

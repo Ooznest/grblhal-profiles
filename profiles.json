@@ -22,7 +22,7 @@
       "description": "Ooznest Linear Actuator Controller"
     },
     {
-      "name": "Ooznest Custom Rotary",
+      "name": "Ooznest Custom",
       "profileURL": "https://github.com/ooznest/grblhal-profiles/blob/main/profiles/ooznest-custom-rotary.json",
       "URL": "https://ooznest.co.uk/",
       "type": "router",
